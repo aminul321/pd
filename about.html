@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="./image-slot.js"></script>
+  <title>About — Aminul Islam Rana</title>
+  <style>
+    body{margin:0;background:#f7f6f1;color:#141d17;font-family:'Public Sans',system-ui,sans-serif}
+    a{color:#123328}
+    a:hover{color:#C4643F}
+    .gnav a{color:#f7f6f1cc;text-decoration:none}
+    .gnav a:hover, .gnav a[aria-current='page']{color:#fff}
+    .gbtn{display:inline-flex;align-items:center;gap:8px;font-family:'Manrope',sans-serif;font-weight:700;font-size:14px;padding:12px 24px;border-radius:999px;text-decoration:none;cursor:pointer;border:1.5px solid transparent}
+    .gh{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:-0.01em}
+    .gcard{background:#ffffff;border-radius:18px;box-shadow:0 8px 24px rgba(18,51,40,0.08)}
+    .gpill{display:inline-flex;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:600}
+  </style>
+</helmet>
+
+<nav class="gnav" style="display:flex;align-items:center;gap:28px;padding:18px clamp(20px,5vw,64px);background:#123328">
+  <span class="gh" style="font-size:19px;color:#fff;margin-right:auto">Aminul Islam Rana</span>
+  <a href="index.html">Home</a>
+  <a href="work.html">Work</a>
+  <a href="experience.html">Experience</a>
+  <a href="about.html" aria-current="page">About</a>
+  <a href="mailto:aminulislamrana321@gmail.com" class="gbtn" style="background:#C4643F;color:#fff">Contact</a>
+</nav>
+
+<div style="max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,64px)">
+
+  <section style="padding:80px 0 56px;display:grid;grid-template-columns:minmax(0,7fr) minmax(220px,5fr);gap:40px;align-items:start">
+    <div>
+      <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328;margin-bottom:20px">About</span>
+      <h1 class="gh" style="font-size:clamp(36px,4.8vw,54px);line-height:1.1;margin:0 0 24px">Designing with people, not just for them</h1>
+      <p style="font-size:16.5px;line-height:1.7;margin:0 0 16px;color:#2c352f">I am a Product Designer with more than five years of experience designing digital products for startups and businesses. I specialize in creating intuitive, scalable, and human-centered experiences across mobile applications, SaaS platforms, and enterprise systems.</p>
+      <p style="font-size:16.5px;line-height:1.7;margin:0;color:#2c352f">Throughout my career, I have worked closely with developers, product managers, stakeholders, and international clients to transform complex business requirements into simple and usable digital experiences. I believe great products are built by understanding people first — my design process combines user research, business strategy, accessibility, design systems, and iterative testing.</p>
+    </div>
+    <figure class="gcard" style="margin:0;overflow:hidden">
+      <image-slot id="green-about-portrait" shape="rect" style="width:100%;aspect-ratio:4/5" placeholder="Drop a portrait photo"></image-slot>
+    </figure>
+  </section>
+
+  <section style="padding:16px 0 64px">
+    <h2 class="gh" style="font-size:28px;margin:0 0 20px">Good design should be</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px">
+      <span class="gpill" style="background:#123328;color:#fff">Human-centered</span>
+      <span class="gpill" style="background:#123328;color:#fff">Accessible</span>
+      <span class="gpill" style="background:#123328;color:#fff">Safe</span>
+      <span class="gpill" style="background:#123328;color:#fff">Simple</span>
+      <span class="gpill" style="background:#123328;color:#fff">Scalable</span>
+      <span class="gpill" style="background:#123328;color:#fff">Business-oriented</span>
+    </div>
+    <p style="font-size:15px;line-height:1.65;max-width:65ch;margin:0;color:#3b463f">I enjoy solving complex problems with elegant user experiences rather than adding unnecessary visual complexity.</p>
+  </section>
+
+  <section style="padding:0 0 64px">
+    <span style="display:block;font-size:13px;font-weight:600;color:#C4643F;margin-bottom:24px">Industry focus</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+      <div class="gcard" style="padding:32px">
+        <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#123328;margin:0 0 12px">Primary</p>
+        <h3 class="gh" style="font-size:22px;margin:0 0 10px">Healthcare</h3>
+        <p style="margin:0 0 16px;font-size:14.5px;line-height:1.6;color:#3b463f">I am intentionally building my career toward Healthcare Product Design — designing systems that improve patient safety, clinician workflows, accessibility, and healthcare experiences.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Electronic Health Records</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">HIPAA-aware Design Thinking</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Patient Portals</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Doctor Dashboards</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Medical SaaS</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Appointment Systems</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Healthcare Accessibility</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Authentication for Healthcare Apps</span>
+        </div>
+      </div>
+      <div class="gcard" style="padding:32px">
+        <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#123328;margin:0 0 12px">Secondary</p>
+        <h3 class="gh" style="font-size:22px;margin:0 0 10px">SaaS products</h3>
+        <p style="margin:0 0 16px;font-size:14.5px;line-height:1.6;color:#3b463f">I enjoy solving complicated workflows inside business software.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">CRM</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">ERP</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Admin Panels</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Internal Tools</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Analytics Platforms</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Productivity Software</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 64px">
+    <span style="display:block;font-size:13px;font-weight:600;color:#C4643F;margin-bottom:24px">Beyond design</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px">
+      <div class="gcard" style="padding:28px">
+        <h4 class="gh" style="font-size:17px;margin:0 0 12px">Interests</h4>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Learning Arabic</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Quran Recitation</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Islamic Nasheed</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Traveling</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Cricket</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Writing Poetry</span>
+        </div>
+      </div>
+      <div class="gcard" style="padding:28px">
+        <h4 class="gh" style="font-size:17px;margin:0 0 12px">Personality</h4>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Curious</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Detail-oriented</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Calm</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Analytical</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Growth-minded</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Patient</span>
+          <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328">Passionate about Learning</span>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:13.5px;line-height:1.6;margin:20px 0 0;color:#6b756e">Inspirations: Don Norman (Human-Centered Design), Muzammil Hasballah (Quran recitation).</p>
+  </section>
+
+  <section style="padding:0 0 96px">
+    <span class="gpill" style="background:rgba(18,51,40,0.08);color:#123328;margin-bottom:16px">Recognition</span>
+    <h3 class="gh" style="font-size:24px;margin:8px 0 0">Visionary Designer of the Year — 2024</h3>
+  </section>
+
+</div>
+
+<footer style="max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,64px) 48px">
+  <div style="border-top:1px solid rgba(18,51,40,0.12);margin-bottom:32px"></div>
+  <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:baseline">
+    <div>
+      <div class="gh" style="font-size:18px">Aminul Islam Rana</div>
+      <div style="font-size:13px;color:#3b463f;margin-top:4px">Product Designer · Dhaka, Bangladesh</div>
+    </div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap;font-size:13px">
+      <a href="mailto:aminulislamrana321@gmail.com">Email</a>
+      <a href="tel:01923285751">Phone</a>
+      <a href="https://www.linkedin.com/in/airana321/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.behance.net/aminul_321" target="_blank" rel="noopener">Behance</a>
+      <a href="https://medium.com/@airana321" target="_blank" rel="noopener">Medium</a>
+    </div>
+  </div>
+  <div style="font-size:12px;color:#6b756e;margin-top:32px">© 2026 Aminul Islam Rana.</div>
+</footer>
+
+</x-dc>
+</body>
+</html>

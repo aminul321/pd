@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="./image-slot.js"></script>
+  <title>Aminul Islam Rana — Product Designer</title>
+  <style>
+    body{margin:0;background:#f7f6f1;color:#141d17;font-family:'Public Sans',system-ui,sans-serif}
+    a{color:#123328}
+    a:hover{color:#C4643F}
+    .gnav a{color:#f7f6f1cc;text-decoration:none}
+    .gnav a:hover, .gnav a[aria-current='page']{color:#fff}
+    .gbtn{display:inline-flex;align-items:center;gap:8px;font-family:'Manrope',sans-serif;font-weight:700;font-size:14px;padding:12px 24px;border-radius:999px;text-decoration:none;cursor:pointer;border:1.5px solid transparent}
+    .gh{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:-0.01em}
+    .gcard{background:#ffffff;border-radius:18px;box-shadow:0 8px 24px rgba(18,51,40,0.08)}
+  </style>
+</helmet>
+
+<nav class="gnav" style="display:flex;align-items:center;gap:28px;padding:18px clamp(20px,5vw,64px);background:#123328">
+  <span class="gh" style="font-size:19px;color:#fff;margin-right:auto">Aminul Islam Rana</span>
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="work.html">Work</a>
+  <a href="experience.html">Experience</a>
+  <a href="about.html">About</a>
+  <a href="mailto:aminulislamrana321@gmail.com" class="gbtn" style="background:#C4643F;color:#fff">Contact</a>
+</nav>
+
+<div style="max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,64px)">
+
+  <section style="padding:96px 0 64px">
+    <span style="display:inline-block;background:rgba(18,51,40,0.08);color:#123328;padding:6px 16px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:24px">Product Designer · Dhaka, Bangladesh</span>
+    <h1 class="gh" style="font-size:clamp(42px,6vw,74px);line-height:1.05;margin:0 0 24px">Aminul Islam Rana</h1>
+    <p style="font-size:18px;line-height:1.65;max-width:60ch;margin:0 0 32px;color:#3b463f">I am a Product Designer with more than five years of experience designing digital products for startups and businesses. I specialize in creating intuitive, scalable, and human-centered experiences across mobile applications, SaaS platforms, and enterprise systems.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="work.html" class="gbtn" style="background:#C4643F;color:#fff">View work</a>
+      <a href="mailto:aminulislamrana321@gmail.com" class="gbtn" style="background:transparent;color:#123328;border-color:#123328">Get in touch</a>
+      <a href="uploads/Product%20Designer%20CV%20of%20Aminul%20Islam%20Rana.pdf" target="_blank" rel="noopener" class="gbtn" style="background:transparent;color:#3b463f;border-color:transparent;text-decoration:underline">Download CV</a>
+    </div>
+  </section>
+
+  <section style="padding:16px 0 64px" aria-label="At a glance">
+    <div class="gcard" style="padding:40px clamp(24px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px 24px">
+      <div><p class="gh" style="font-size:clamp(30px,3vw,42px);color:#C4643F;margin:0">5+</p><p style="font-size:13px;color:#3b463f;margin:8px 0 0">Years of product design</p></div>
+      <div><p class="gh" style="font-size:clamp(30px,3vw,42px);color:#C4643F;margin:0">9+</p><p style="font-size:13px;color:#3b463f;margin:8px 0 0">Mobile apps launched</p></div>
+      <div><p class="gh" style="font-size:clamp(30px,3vw,42px);color:#C4643F;margin:0">3.5 yrs</p><p style="font-size:13px;color:#3b463f;margin:8px 0 0">Longest client engagement</p></div>
+      <div><p class="gh" style="font-size:clamp(30px,3vw,42px);color:#C4643F;margin:0">200+</p><p style="font-size:13px;color:#3b463f;margin:8px 0 0">Freelance projects delivered</p></div>
+    </div>
+  </section>
+
+  <section style="padding:32px 0 64px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:32px">
+      <div>
+        <span style="display:block;font-size:13px;font-weight:600;color:#C4643F;margin-bottom:8px">Selected work</span>
+        <h2 class="gh" style="margin:0;font-size:32px">Mobile products, end to end</h2>
+      </div>
+      <a href="work.html" class="gbtn" style="background:transparent;color:#123328;border-color:#123328">All work</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px">
+      <a href="project-maway.html" style="text-decoration:none;color:inherit;display:block" class="gcard">
+        <image-slot id="green-home-thumb-maway" shape="rect" style="width:100%;aspect-ratio:4/3;border-radius:18px 18px 0 0" placeholder="Drop a Maway screen"></image-slot>
+        <div style="padding:18px">
+          <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#C4643F">Mobile app</div>
+          <div class="gh" style="font-size:20px;margin-top:4px">Maway</div>
+          <p style="margin:6px 0 0;font-size:13px;color:#3b463f">Genie InfoTech · Figma, Zeplin</p>
+        </div>
+      </a>
+      <a href="project-limadi.html" style="text-decoration:none;color:inherit;display:block" class="gcard">
+        <image-slot id="green-home-thumb-limadi" shape="rect" style="width:100%;aspect-ratio:4/3;border-radius:18px 18px 0 0" placeholder="Drop a Limadi screen"></image-slot>
+        <div style="padding:18px">
+          <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#C4643F">Mobile app</div>
+          <div class="gh" style="font-size:20px;margin-top:4px">Limadi</div>
+          <p style="margin:6px 0 0;font-size:13px;color:#3b463f">Genie InfoTech · Figma, Zeplin</p>
+        </div>
+      </a>
+      <a href="project-athkar.html" style="text-decoration:none;color:inherit;display:block" class="gcard">
+        <image-slot id="green-home-thumb-athkar" shape="rect" style="width:100%;aspect-ratio:4/3;border-radius:18px 18px 0 0" placeholder="Drop an Athkar screen"></image-slot>
+        <div style="padding:18px">
+          <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#C4643F">Mobile app</div>
+          <div class="gh" style="font-size:20px;margin-top:4px">Athkar</div>
+          <p style="margin:6px 0 0;font-size:13px;color:#3b463f">Genie InfoTech · Figma, Zeplin</p>
+        </div>
+      </a>
+      <a href="project-gifty.html" style="text-decoration:none;color:inherit;display:block" class="gcard">
+        <image-slot id="green-home-thumb-gifty" shape="rect" style="width:100%;aspect-ratio:4/3;border-radius:18px 18px 0 0" placeholder="Drop a Gifty screen"></image-slot>
+        <div style="padding:18px">
+          <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#C4643F">Mobile app</div>
+          <div class="gh" style="font-size:20px;margin-top:4px">Gifty</div>
+          <p style="margin:6px 0 0;font-size:13px;color:#3b463f">Genie InfoTech · Figma, Zeplin</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section style="padding:16px 0 80px" aria-label="Focus areas">
+    <span style="display:block;font-size:13px;font-weight:600;color:#C4643F;margin-bottom:24px">Where I'm headed</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+      <div class="gcard" style="padding:32px">
+        <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#123328;margin:0 0 12px">Primary</p>
+        <h3 class="gh" style="font-size:22px;margin:0 0 10px">Healthcare product design</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#3b463f">I am intentionally building my career toward healthcare product design — systems that improve patient safety, clinician workflows, accessibility, and healthcare experiences.</p>
+      </div>
+      <div class="gcard" style="padding:32px">
+        <p style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#123328;margin:0 0 12px">Secondary</p>
+        <h3 class="gh" style="font-size:22px;margin:0 0 10px">SaaS products</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#3b463f">I enjoy solving complicated workflows inside business software — CRMs, ERPs, admin panels, and internal tools.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<section style="background:#123328;color:#f7f6f1">
+  <div style="max-width:1160px;margin:0 auto;padding:72px clamp(20px,5vw,64px)">
+    <h3 class="gh" style="font-size:clamp(32px,4.5vw,50px);line-height:1.1;margin:0 0 28px">Let's build something people can trust.</h3>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="mailto:aminulislamrana321@gmail.com" class="gbtn" style="background:#C4643F;color:#fff">Get in touch</a>
+      <a href="work.html" class="gbtn" style="background:transparent;color:#f7f6f1;border-color:#f7f6f1">See the work</a>
+    </div>
+  </div>
+</section>
+
+<footer style="max-width:1160px;margin:0 auto;padding:48px clamp(20px,5vw,64px)">
+  <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:baseline">
+    <div>
+      <div class="gh" style="font-size:18px">Aminul Islam Rana</div>
+      <div style="font-size:13px;color:#3b463f;margin-top:4px">Product Designer · Dhaka, Bangladesh</div>
+    </div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap;font-size:13px">
+      <a href="mailto:aminulislamrana321@gmail.com">Email</a>
+      <a href="tel:01923285751">Phone</a>
+      <a href="https://www.linkedin.com/in/airana321/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.behance.net/aminul_321" target="_blank" rel="noopener">Behance</a>
+      <a href="https://medium.com/@airana321" target="_blank" rel="noopener">Medium</a>
+    </div>
+  </div>
+  <div style="font-size:12px;color:#6b756e;margin-top:32px">© 2026 Aminul Islam Rana.</div>
+</footer>
+
+</x-dc>
+</body>
+</html>
